@@ -12,7 +12,7 @@
 + `project_id` references `projects`
 + `belongs_to project`
 
-## 'favorites'
+## `favorites`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
