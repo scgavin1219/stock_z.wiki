@@ -5,7 +5,7 @@ Stock Z Design Dogs
 [stock z app live]()
 
 * [Feature List](Feature-List)
-* Schema
+* [Schema](Schema)
 * Sample State
 * Frontend Routes
 * Backend Routes
