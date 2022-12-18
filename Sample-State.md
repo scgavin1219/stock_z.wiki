@@ -1,6 +1,6 @@
 {
   entities: {
-    listings: {
+  listings: {
       1: {
         id: 1,
         user_id: 1,
@@ -96,10 +96,11 @@
          written_rating: "so comfy, I love it!"
         }
     },
+}
   
 
   session: {
        user_id: 2 
    }
-    }
+ 
 }
