@@ -11,6 +11,7 @@
         brand: Jordan,
         image: '...', 
       },
+
       2: {
         id: 2,
         user_id: 2,
@@ -21,9 +22,8 @@
         brand: Pokemon,
         image: '...', 
       }
-     }
+     },
 
-    },
     users: {
       4: {
         id: 4,
@@ -52,8 +52,8 @@
          rating: 3,
          written_rating: "so comfy, I love it!"
         }
-    }
-  },
+    },
+
       cart: {
        1: {
          id: 2,
@@ -68,8 +68,8 @@
          product_id: 2,
          cost: 5.50
         }
-    }
-  },
+    },
+ 
      cart_items: {
        1: {
          id: 2,
