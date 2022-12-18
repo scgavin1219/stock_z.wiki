@@ -28,6 +28,7 @@
         id: 4,
         email: "scgavin13@yahoo.com",       
       },
+
       7: {
         id: 7,
         email: "idk@gmail.com",
@@ -52,13 +53,14 @@
         }
     }
   },
-    cart: {
+      cart: {
        1: {
          id: 2,
          product_id: 3,
          product_id: 1,
          cost: 137.84
-        }
+        },
+
       2: {
          id: 3,
          product_id: 5,
@@ -74,7 +76,7 @@
          cart_id_id: 1,
          cost: 137.84,
          quantity: 2
-        }
+        },
        2: {
          id: 8,
          product_id: 11,
@@ -82,8 +84,8 @@
          cost: 17.80,
          quantity :1
         }
-    }
-  },
+    },
+ 
      reviews: {
        1: {
          id: 2,
@@ -92,8 +94,8 @@
          rating: 3,
          written_rating: "so comfy, I love it!"
         }
-    }
-  },
+    },
+  
 
   session: {
        user_id: 2 
