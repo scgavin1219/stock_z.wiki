@@ -21,6 +21,7 @@
         brand: Pokemon,
         image: '...', 
       }
+     }
 
     },
     users: {
