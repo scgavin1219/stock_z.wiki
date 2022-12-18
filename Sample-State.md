@@ -20,7 +20,7 @@
         description: 1st edition,
         brand: Pokemon,
         image: '...', 
-      },
+      }
 
     },
     users: {
@@ -40,8 +40,7 @@
            userId: 2,
            product_id: 1
         }
-    }
-  },
+     },
 
      reviews: {
        1: {
