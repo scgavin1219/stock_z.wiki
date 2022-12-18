@@ -101,4 +101,5 @@
   session: {
        user_id: 2 
    }
+    }
 }
