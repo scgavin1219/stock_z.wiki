@@ -1,4 +1,4 @@
-
+{
   entities: {
   listings: {
       1: {
@@ -96,7 +96,7 @@
          written_rating: "so comfy, I love it!"
         }
     },
-}
+
   
 
   session: {
