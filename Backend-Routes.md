@@ -3,8 +3,8 @@
 
 ## API Endpoints
 ### users
-`GET /api/users` - returns user favorites and purchases
-`POST /api/users` - sign up
++ `GET /api/users` - returns user favorites and purchases
++ `POST /api/users` - sign up
 
 ### session
 + `GET /api/session` - restore session
