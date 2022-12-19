@@ -12,6 +12,15 @@
 + `project_id` references `projects`
 + `belongs_to project`
 
+##`categories`
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | bigint    | not null, primary key     |
+| category        | string    | not null, unique          |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
+
 
 ## `listings`
 | column name | data type | details                        |
