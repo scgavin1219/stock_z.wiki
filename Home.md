@@ -7,7 +7,7 @@ Stock Z Design Dogs
 * [Feature List](Feature-List)
 * [Schema](Schema-Page)
 * [Sample State](Sample-State)
-* Frontend Routes
-* Backend Routes
+* [Frontend Routes](Frontend-Routes)
+* [Backend Routes](Backend-Routes)
 
 
