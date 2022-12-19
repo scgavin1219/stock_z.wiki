@@ -1,2 +1,15 @@
 + `/`
    + `Splash`
++ `/login`
+   + `SessionForm`
++ `/signup`
+   + `SessionFrom`
++ `/product`
+   + `ProductIndex`
++ `/product/:productId`
+   + `ProductShow`
++ `/cart`
+   + `CartIndex`
++ `/users/:userId`
+   + `UserProfile`
+   + `UserFavorites`
