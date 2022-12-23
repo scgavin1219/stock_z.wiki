@@ -9,7 +9,7 @@
         price: 120.99,
         description: high top, comfy,
         brand: Jordan,
-        image: '...', 
+        image: '...' 
       },
 
       2: {
@@ -27,12 +27,12 @@
     users: {
       4: {
         id: 4,
-        email: "scgavin13@yahoo.com",       
+        email: "scgavin13@yahoo.com"       
       },
 
       7: {
         id: 7,
-        email: "idk@gmail.com",
+        email: "idk@gmail.com"
       }
     },
 
