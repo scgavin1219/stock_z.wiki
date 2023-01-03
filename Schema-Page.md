@@ -28,6 +28,7 @@
 | id          | bigint    | not null, primary key          |
 | user_id     | bigint    | not null, indexed, foreign key |
 | product_id  | integer   | not null, indexed, foreign key |
+| old_price   | float     | not null                       |
 | price       | float     | not null                       |
 | description | text      | not null                       |
 | brand       | string    | not null                       |
