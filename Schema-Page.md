@@ -26,8 +26,6 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
-| user_id     | bigint    | not null, indexed, foreign key |
-| product_id  | integer   | not null, indexed, foreign key |
 | old_price   | float     | not null                       |
 | price       | float     | not null                       |
 | description | text      | not null                       |
@@ -37,7 +35,7 @@
 | updated_at  | datetime  | not null                       |
 + `belongs_to user`
 + `user_id` references `users`
-+ `product_id references `product`
+
 
 ## `reviews`
 | column name    | data type | details                        |
