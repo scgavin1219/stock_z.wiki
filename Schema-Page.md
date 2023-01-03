@@ -67,19 +67,6 @@
 + `belongs_to product`
 + `belongs_to user`
 
-## `cart`
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | bigint    | not null, primary key          |
-| product_id  | bigint    | not null, indexed, foreign key |
-| cost        | float     | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-+ index on `user_id`
-+ `belongs_to user`
-+ `has_many cart_items`
-
 ## `cart_items`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
