@@ -4,12 +4,24 @@
    + `SessionForm`
 + `/signup`
    + `SessionFrom`
-+ `/product`
-   + `ProductIndex`
-+ `/product/:productId`
++ `/listings`
+   + `ListingsIndex`
++ `/listings/:listingId`
    + `ProductShow`
-+ `/cart`
-   + `CartIndex`
-+ `/users/:userId`
-   + `UserProfile`
-   + `UserFavorites`
++ `/checkout`
+   + `Purchase`
++ `/reviews/:listingId`
+   + `ReviewIndex`
++ `/search/:query`
+   + `SearchIndex`
++ `/error`
+   + `404Page`
++ `/watches`
+   +`WatchesIndex`
++ `/sneakers`
+   +`ShoesIndex`
++ `/tradingcards`
+   +`CardsIndex`
++ `/electronics`
+   +`ElectronicsIndex`
+
