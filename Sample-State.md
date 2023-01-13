@@ -3,10 +3,11 @@
     listings: {
       1: {
         id: 1,
-        user_id: 1,
-        category_id: 2 
-        product: Jordan 1,
+        brand: Jordan 
+        name: Jordan 1,
+        colorway: red/blue/white,
         price: 120.99,
+        oldPrice: 123.33
         description: high top, comfy,
         brand: Jordan,
         liked: true,
