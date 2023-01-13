@@ -17,11 +17,11 @@
 + `/error`
    + `404Page`
 + `/watches`
-   +`WatchesIndex`
+   + `WatchesIndex`
 + `/sneakers`
-   +`ShoesIndex`
+   + `ShoesIndex`
 + `/tradingcards`
-   +`CardsIndex`
+   + `CardsIndex`
 + `/electronics`
-   +`ElectronicsIndex`
+   + `ElectronicsIndex`
 
