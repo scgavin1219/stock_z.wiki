@@ -51,7 +51,7 @@
 | updated_at  | datetime  | not null                       |
 
 + `user_id` references `users`
-+ `listing_id references `listing`
++ `listing_id` references `listing`
 + index on `[:product_id, :user_id], unique: true`
 + `belongs_to listing`
 + `belongs_to user`
