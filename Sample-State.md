@@ -1,5 +1,5 @@
 ```{
-  entities: {
+  
     listings: {
       1: {
         id: 1,
@@ -9,7 +9,8 @@
         price: 120.99,
         description: high top, comfy,
         brand: Jordan,
-        image: '...' 
+        liked: true,
+        photoUrls: ['...', '...']
       },
 
       2: {
