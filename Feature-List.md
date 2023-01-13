@@ -11,8 +11,6 @@
 + Site will have categorized listings
 + Categories will include: Sneakers, Electronics, Trading Cards, and Accessories
 
-
-
 4. Shopping Cart (1/4/2023, 2 days)
 + When signed in user can add items to a shopping cart
 + Users will be able to add/subtract items from their shopping carts
@@ -25,10 +23,10 @@
 
 5. Favorites (1/10/2023, 2 days)
 + When logged in users will be able to favorite a listing
-+ On the users profile they will be able to see favorites and past purchases
++ On the users profile they will be able to see favorites
 
 6. Search (1/12/2022, 2 days)
-+ Users will be able to search for brands and items
++ Users will be able to search for name, description, and categories
 +
 
 7. Production README (1/13/2023, 0.5 days)
