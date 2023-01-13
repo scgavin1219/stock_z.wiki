@@ -12,16 +12,6 @@
 + `project_id` references `projects`
 + `belongs_to project`
 
-##`categories`
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | bigint    | not null, primary key     |
-| category        | string    | not null, unique          |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
-
-
-
 ## `listings`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -41,7 +31,7 @@
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
 | id             | bigint    | not null, primary key          |
-| product_id     | integer   | not null, indexed, foreign key |
+| listing_id     | integer   | not null, indexed, foreign key |
 | user_id        | integer   | not null, indexed, foreign key |
 | rating         | integer   | not null                       |
 | written_rating | text      |                                |
@@ -61,26 +51,24 @@
 | updated_at  | datetime  | not null                       |
 
 + `user_id` references `users`
-+ `product_id references `product`
++ `listing_id references `listing`
 + index on `[:product_id, :user_id], unique: true`
-+ `belongs_to product`
++ `belongs_to listing`
 + `belongs_to user`
 
-## `cart_items`
+## `carts`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
 | product_id  | bigint    | not null, indexed, foreign key |
-| cart_id     | bigint    | not null, foreign_key          |
-| cost        | float     | not null                       |
+| user_id     | bigint    | not null, foreign_key          |
 | quantity    | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-+ index on `product_id`
-+ `belongs_to cart`
-+ `belongs_to product`
-+ `has_many cart_items`
-+ `product_id references products`
-+ `cart_id references cart`
++ `user_id` references `users`
++ `listing_id references `listing`
++ index on `[:product_id, :user_id], unique: true`
++ `belongs_to listing`
++ `belongs_to user`
 
